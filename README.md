@@ -16,8 +16,6 @@ Contact: [asdbusiness.official@gmail.com](mailto:asdbusiness.official@gmail.com)
 | [AeroNetwork](https://github.com/asdofficial/aeronetwork) | Local-first Windows Wi-Fi analyzer and layered network diagnostics | Node.js, Express, SQLite, PWA |
 | [AeroLatency](https://github.com/asdofficial/aerolatency) | Portable Windows game ping, ISP, and network latency monitor | C#, WPF, .NET Framework |
 | [AeroNote](https://github.com/asdofficial/AeroNote) | Background voice recorder with BYOK Gemini and Groq transcription | React Native, Expo, TypeScript |
-| [AeroTrack](https://github.com/asdofficial/aerotrack) | Early beta cross-platform Find My tracking dashboard and PWA | Python, FastAPI, PWA |
-| [Hamsterball-MP](https://github.com/asdofficial/hamsterball-mp) | Early beta native 32-bit C++ P2P multiplayer mod for Hamsterball | C++17, Win32, UDP |
 | [asdofficial.github.io](https://github.com/asdofficial/asdofficial.github.io) | Official portal and release index for ASD Official tools | React, TypeScript, Vite, Tailwind CSS |
 
 ## Engineering approach
