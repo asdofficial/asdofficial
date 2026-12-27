@@ -10,8 +10,10 @@ Contact: [asdbusiness.official@gmail.com](mailto:asdbusiness.official@gmail.com)
 | Project | Description | Stack |
 | --- | --- | --- |
 | [AeroDisk](https://github.com/asdofficial/aerodisk) | Local-first Windows storage analyzer and safe cleanup manager | Tauri 2, Rust, React, TypeScript |
+| [AeroCam](https://github.com/asdofficial/aerocam) | Wireless and USB phone webcam and mic bridge for Windows | Tauri 2, Rust, React, TypeScript |
 | [AeroBoost](https://github.com/asdofficial/aeroboost) | Portable, reversible Windows game optimizer and ETW FPS HUD | Python, pywebview, Windows ETW |
 | [AeroCast](https://github.com/asdofficial/aerocast) | Browser-based remote screen mirroring and control over LAN or tunnel | Python, FastAPI, React, TypeScript |
+| [AeroNote](https://github.com/asdofficial/AeroNote) | Background voice recorder with BYOK Gemini and Groq transcription | React Native, Expo, TypeScript |
 | [asdofficial.github.io](https://github.com/asdofficial/asdofficial.github.io) | Official portal and release index for ASD Official tools | React, TypeScript, Vite, Tailwind CSS |
 
 ## Engineering approach
